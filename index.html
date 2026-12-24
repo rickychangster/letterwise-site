@@ -78,6 +78,7 @@ nav{display:flex;gap:22px;font-size:15px}nav a{color:var(--onDeepGrey);text-deco
 .why li{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
 .why li strong{display:block;font-size:18px;margin-bottom:2px}
 .why li span{color:var(--grey);font-size:16px}
+.sig{font-weight:700;color:var(--primary);margin-top:1.4em}.sig::before{content:'';display:inline-block;width:28px;height:3px;background:var(--amber);vertical-align:middle;margin-right:12px;border-radius:2px}
 @media(max-width:820px){.why .wrap{grid-template-columns:minmax(0,1fr)}}
 
 /* features */
@@ -164,9 +165,10 @@ footer .brand{color:var(--onDeep);font-size:17px}
 <section class="band why">
   <div class="wrap">
     <div>
-      <h2>Made for the words you already know</h2>
-      <p>Spell-checkers need you to get close. When a word you use every day suddenly won't come, you're often not close enough for autocorrect to help, and asking a voice assistant breaks your train of thought.</p>
-      <p>Letterwise is built for that moment, and for the practice that makes it happen less often.</p>
+      <h2>Why I made Letterwise</h2>
+      <p>I kept forgetting how to spell ordinary words. Not hard ones: everyday words I use all the time. Often I couldn't type enough of the word for autocorrect to work it out, so I'd stop, say it to Google's voice recognition, and copy down the spelling it showed me.</p>
+      <p>That got me the word, but it broke my train of thought every time, and a week later I'd forget the same word again. So I built the tool I wanted: say the word, see it spelled with the tricky letters marked, then practise it for a few minutes a day until it stays.</p>
+      <p class="sig">Ricky Chang, maker of Letterwise</p>
     </div>
     <ul>
       <li><strong>Find it by saying it</strong><span>Say the word and see it spelled, split into parts, with sound-alikes like principal and principle told apart.</span></li>
