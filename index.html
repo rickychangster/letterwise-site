@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Letterwise</title>
+<meta name="claude:search" content="The home page for Letterwise, a free spelling app: say a word to see how it's spelled, then practise it until it sticks. A navy hero with iPhone screenshots, feature sections, a privacy promise, where to get it, and common questions. A product landing page or app website.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Say a word to see how it's spelled, then practise it until it sticks. Free, no account, no ads. Coming soon to the App Store; try it now in your browser.">
+<meta name="theme-color" content="#0F2C40">
+<link rel="canonical" href="https://letterwise.rickychang.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://letterwise.rickychang.com/">
+<meta property="og:title" content="Letterwise: say the word, see how it's spelled">
+<meta property="og:description" content="A calm spelling companion for the everyday words that won't come. Free, no account, no ads.">
+<meta property="og:image" content="https://letterwise.rickychang.com/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preload" href="fonts/lexend-deca-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:'Lexend Deca';font-weight:400 800;font-display:swap;src:url(fonts/lexend-deca-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212,U+FEFF}
+@font-face{font-family:'Lexend Deca';font-weight:400 800;font-display:swap;src:url(fonts/lexend-deca-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1EFF,U+2C60-2C7F,U+A720-A7FF}
+/* Harbour Deep, the app's own palette */
+:root{color-scheme:light dark;
+--bg:light-dark(#F3F5F6,#0B141B);--surface:light-dark(#FFFFFF,#131F28);--ink:light-dark(#111D27,#E8EFF5);--grey:light-dark(#47576A,#A2B3C2);
+--line:light-dark(#D5DEE6,#22313D);--soft:light-dark(#E1E9F0,#182733);--primary:light-dark(#1F4E6E,#94C2E2);--accent:light-dark(#2A7C80,#83CDD0);
+--amber:light-dark(#B26F31,#E59C5E);--deep:#0F2C40;--deep2:#173D58;--onDeep:#F3F5F6;--onDeepGrey:#B9CDDC;--glow:#E59C5E}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'Lexend Deca',system-ui,-apple-system,'Segoe UI',sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:var(--primary);text-underline-offset:3px}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--glow);outline-offset:3px;border-radius:6px}
+h1,h2,h3{line-height:1.08;margin:0 0 .45em;font-weight:800;letter-spacing:-.01em}
+h1{font-size:clamp(38px,6vw,64px)}h2{font-size:clamp(30px,4.2vw,46px)}h3{font-size:22px;line-height:1.25}
+p{margin:0 0 1em;max-width:62ch}
+.band{padding-block:clamp(48px,7vw,104px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1200px;margin-inline:auto}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:12px;z-index:9;background:var(--surface);padding:8px 14px}
+
+/* header */
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--deep) 92%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:var(--onDeep)}
+header .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);max-width:none}
+.brand{display:flex;align-items:center;gap:10px;color:inherit;text-decoration:none;font-weight:800;font-size:20px;margin-right:auto}
+.brand img{width:34px;height:34px;border-radius:9px}
+nav{display:flex;gap:22px;font-size:15px}nav a{color:var(--onDeepGrey);text-decoration:none}nav a:hover{color:var(--onDeep)}
+@media(max-width:720px){nav{display:none}}
+
+/* buttons */
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 18px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;font:inherit;font-weight:700;font-size:16px;text-decoration:none;border:2px solid transparent}
+.btn.main{background:var(--glow);color:#1B1206}.btn.main:hover{background:#F0B07A}
+.btn.soon{border-color:#4E7593;color:var(--onDeep);cursor:default}
+.btn.soon small{display:block;font-weight:500;font-size:12px;color:var(--onDeepGrey);line-height:1.1}
+.btn.soon span{line-height:1.15}
+.btn svg{flex:none}
+.sm{font-size:14px}
+
+/* hero */
+.hero{background:radial-gradient(120% 90% at 85% 10%,var(--deep2),var(--deep) 60%);color:var(--onDeep);padding-top:clamp(40px,6vw,88px);padding-bottom:0;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
+.hero p.lede{font-size:clamp(18px,1.9vw,21px);color:var(--onDeepGrey)}
+.hero .note{color:var(--onDeepGrey)}
+.word{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 26px}
+.word b{display:grid;place-items:center;min-width:44px;height:52px;padding:0 10px;border-radius:10px;background:rgba(243,245,246,.08);border:1.5px solid rgba(185,205,220,.28);font-size:26px;font-weight:700}
+.word b.t{border-bottom:5px solid var(--glow);color:#FFE2C7}
+.phones{position:relative;height:clamp(420px,48vw,640px);align-self:end}
+.phone{position:absolute;bottom:-60px;width:min(48%,300px);border-radius:clamp(26px,3.4vw,44px);background:#05101A;padding:clamp(6px,.7vw,10px);box-shadow:0 30px 60px rgba(0,0,0,.45),inset 0 0 0 1.5px #2C4A62}
+.phone img{border-radius:clamp(20px,2.8vw,36px);width:100%;height:auto}
+.phone.a{left:6%;z-index:2}.phone.b{left:46%;bottom:-120px;transform:rotate(4deg)}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.phones{height:clamp(280px,80vw,460px)}.phone{width:min(46%,250px);bottom:-90px}.phone.a{left:4%}.phone.b{left:50%;bottom:-150px}}
+@media(max-width:480px){.word{gap:4px}.word b{min-width:0;flex:1;height:44px;padding:0;font-size:20px}}
+
+/* why */
+.why .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:start}
+.why ul{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.why li{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.why li strong{display:block;font-size:18px;margin-bottom:2px}
+.why li span{color:var(--grey);font-size:16px}
+@media(max-width:820px){.why .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* features */
+.feat{background:var(--surface);border-block:1px solid var(--line)}
+.row{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,6vw,96px);align-items:center;margin-bottom:clamp(56px,8vw,112px)}
+.row:last-of-type{margin-bottom:0}
+.row.flip .shot{order:2}
+.shot{justify-self:center;width:min(100%,330px);border-radius:40px;padding:9px;background:#05101A;box-shadow:0 24px 48px rgba(15,44,64,.22)}
+.shot img{border-radius:32px}
+.row ul{padding-left:1.1em;margin:0;color:var(--grey)}.row li{margin:6px 0}.row li::marker{color:var(--amber)}
+.kicker{color:var(--accent);font-weight:700;font-size:16px;margin-bottom:8px}
+@media(max-width:760px){.row,.row.flip{grid-template-columns:minmax(0,1fr)}.row.flip .shot{order:0}.shot{width:min(80%,300px)}}
+.more{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px;margin-top:clamp(56px,8vw,96px)}
+.more div{border-top:3px solid var(--primary);padding-top:14px}
+.more h3{font-size:18px;margin-bottom:6px}.more p{color:var(--grey);font-size:16px;margin:0}
+.next{margin-top:32px;color:var(--grey);font-size:16px}
+
+/* privacy */
+.priv{background:var(--deep);color:var(--onDeep)}
+.priv .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,5vw,80px);align-items:center}
+.priv p{color:var(--onDeepGrey)}.priv a{color:#9FD3F2}
+.promise{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;border-radius:20px;overflow:hidden}
+.promise div{background:var(--deep2);padding:22px}
+.promise b{display:block;font-size:clamp(22px,2.4vw,30px);color:#FFE2C7;line-height:1.1;margin-bottom:6px}
+.promise span{color:var(--onDeepGrey);font-size:15px}
+@media(max-width:820px){.priv .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* get it */
+.get .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:18px;margin-top:28px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:26px;display:flex;flex-direction:column;gap:6px}
+.card h3{margin:0}.card p{color:var(--grey);font-size:16px;margin:0 0 12px}
+.tag{align-self:flex-start;font-size:13px;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--soft);color:var(--primary)}
+.tag.on{background:var(--accent);color:light-dark(#fff,#0B141B)}
+.card .go{margin-top:auto;font-weight:700}
+
+/* faq */
+.faq .wrap{max-width:860px}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;padding:20px 0;font-weight:700;font-size:18px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:'+';color:var(--amber);font-size:26px;line-height:1}
+details[open] summary::after{content:'–'}
+details p{color:var(--grey);margin-top:-6px}
+
+footer{background:var(--deep);color:var(--onDeepGrey);font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center}
+footer a{color:var(--onDeep)}
+footer .brand{color:var(--onDeep);font-size:17px}
+@media(prefers-reduced-motion:no-preference){.phone.b{transition:transform .6s}.phones:hover .phone.b{transform:rotate(2deg) translateY(-8px)}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="img/icon-192.png" alt="" width="34" height="34">Letterwise</a>
+    <nav aria-label="Sections"><a href="#features">Features</a><a href="#privacy">Privacy</a><a href="#get">Get it</a><a href="#questions">Questions</a></nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="band hero" id="top">
+  <div class="wrap">
+    <div>
+      <div class="word" aria-hidden="true"><b>n</b><b>e</b><b class="t">c</b><b>e</b><b class="t">s</b><b class="t">s</b><b>a</b><b>r</b><b>y</b></div>
+      <h1>Say the word. See how it's spelled.</h1>
+      <p class="lede">Letterwise is a calm spelling companion for the everyday words that won't come, even when you know exactly what you mean. Say it out loud, see it spelled with the tricky letters marked, then practise it until it sticks.</p>
+      <div class="btns">
+        <span class="btn soon" role="note" aria-label="Coming soon to the App Store for iPhone">
+          <svg width="22" height="26" viewBox="0 0 22 26" aria-hidden="true"><path fill="currentColor" d="M18.2 13.8c0-3.1 2.6-4.6 2.7-4.7-1.5-2.2-3.8-2.5-4.6-2.5-2-.2-3.8 1.2-4.8 1.2s-2.5-1.1-4.1-1.1C5.3 6.7 3.3 7.9 2.2 9.8c-2.2 3.8-.6 9.5 1.6 12.6 1 1.5 2.3 3.2 3.9 3.1 1.6-.1 2.2-1 4.1-1s2.4 1 4.1 1c1.7 0 2.8-1.5 3.8-3 1.2-1.7 1.7-3.4 1.7-3.5 0 0-3.2-1.2-3.2-5.2ZM15.1 4.6c.9-1 1.4-2.4 1.3-3.8-1.2.1-2.7.8-3.6 1.8-.8.9-1.5 2.3-1.3 3.7 1.4.1 2.7-.7 3.6-1.7Z"/></svg>
+          <span><small>Coming soon to the</small>App Store</span>
+        </span>
+        <a class="btn main" href="https://rickychangster.github.io/letterwise/">Try it free in your browser</a>
+      </div>
+      <p class="note sm">Free. No account. No ads. For iPhone, with an Android version in the works.</p>
+    </div>
+    <div class="phones">
+      <div class="phone a"><img src="img/1-lookup-principle-440.webp" srcset="img/1-lookup-principle-440.webp 440w, img/1-lookup-principle-880.webp 880w" sizes="(max-width:820px) 46vw, 300px" width="440" height="956" alt="Letterwise on iPhone: looking up the word principle, split into parts, with the sound-alike principal explained."></div>
+      <div class="phone b"><img src="img/2-practice-not-quite-440.webp" srcset="img/2-practice-not-quite-440.webp 440w, img/2-practice-not-quite-880.webp 880w" sizes="(max-width:820px) 46vw, 300px" width="440" height="956" alt="Practice after a miss on accommodate: letter tiles show the missing c and m, with a short explanation."></div>
+    </div>
+  </div>
+</section>
+
+<section class="band why">
+  <div class="wrap">
+    <div>
+      <h2>Made for the words you already know</h2>
+      <p>Spell-checkers need you to get close. When a word you use every day suddenly won't come, you're often not close enough for autocorrect to help, and asking a voice assistant breaks your train of thought.</p>
+      <p>Letterwise is built for that moment, and for the practice that makes it happen less often.</p>
+    </div>
+    <ul>
+      <li><strong>Find it by saying it</strong><span>Say the word and see it spelled, split into parts, with sound-alikes like principal and principle told apart.</span></li>
+      <li><strong>Learn why you missed it</strong><span>When you get one wrong, Letterwise shows exactly which letters went astray and names the pattern: double letters, ie or ei, a silent letter.</span></li>
+      <li><strong>Practise a few minutes a day</strong><span>Short rounds from 500 commonly misspelled words, plus the ones you looked up yourself, brought back until they're solid.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band feat" id="features">
+  <div class="wrap">
+    <div class="row">
+      <div class="shot"><img src="img/1-lookup-principle-440.webp" srcset="img/1-lookup-principle-440.webp 440w, img/1-lookup-principle-880.webp 880w" sizes="330px" width="440" height="956" loading="lazy" alt="The Look up screen showing principle, its parts, and how it differs from principal."></div>
+      <div>
+        <p class="kicker">Look up</p>
+        <h2>Say it, and see it spelled</h2>
+        <p>Tap the microphone and say the word. Letterwise spells it in large letters, breaks it into parts and marks the tricky ones.</p>
+        <ul>
+          <li>Quick mode copies the word so you can paste it and carry on</li>
+          <li>Learn mode asks you to type it back once, so it starts to stick</li>
+          <li>On iPhone, voice look-up runs on the phone where supported, so it works offline</li>
+          <li>Ask Siri to "Spell a word with Letterwise", or long-press the icon to start listening</li>
+        </ul>
+      </div>
+    </div>
+    <div class="row flip">
+      <div class="shot"><img src="img/2-practice-not-quite-440.webp" srcset="img/2-practice-not-quite-440.webp 440w, img/2-practice-not-quite-880.webp 880w" sizes="330px" width="440" height="956" loading="lazy" alt="A practice round after a miss: the typed letters compared with the right spelling, tile by tile."></div>
+      <div>
+        <p class="kicker">Practice</p>
+        <h2>Practice that sticks</h2>
+        <p>Letterwise says a word and you type it. Miss, and you see your spelling beside the right one, letter by letter, with the reason it's easy to get wrong.</p>
+        <ul>
+          <li>Hints in steps: how many letters, the first letter, then the tricky part</li>
+          <li>Spell it out: hear any word spelled letter by letter</li>
+          <li>Choose a voice, including your iPhone's Enhanced and Premium voices</li>
+          <li>A word counts as solid after three right answers on separate days</li>
+        </ul>
+      </div>
+    </div>
+    <div class="row">
+      <div class="shot"><img src="img/4-progress-440.webp" srcset="img/4-progress-440.webp 440w, img/4-progress-880.webp 880w" sizes="330px" width="440" height="956" loading="lazy" alt="The Progress screen: answers given, accuracy, a practice calendar and weekly accuracy chart."></div>
+      <div>
+        <p class="kicker">Progress</p>
+        <h2>See what's getting easier</h2>
+        <p>A practice calendar, weekly accuracy, your most-missed words and the kinds of mistakes you make most, so you can see your spelling improve.</p>
+        <ul>
+          <li>Tap any word for its full history</li>
+          <li>Back up your history to a file, and restore it on another device</li>
+          <li>Export spoken flashcards for Anki</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="more">
+      <div><h3>A reminder you can answer</h3><p>The daily reminder asks you to fix one of your own past misspellings, right in the notification, and tells you if you got it.</p></div>
+      <div><h3>Easy to read</h3><p>Lexend Deca or Atkinson Hyperlegible, adjustable letter spacing, larger text and dark mode.</p></div>
+      <div><h3>Works offline</h3><p>Practice, your history and, on most recent iPhones, voice look-up all work without a connection.</p></div>
+      <div><h3>Open source at its core</h3><p>The spelling engine is MIT-licensed on GitHub, so anyone can see how it works.</p></div>
+    </div>
+    <p class="next">Coming in the next update: an optional copy of your history in your own iCloud Drive, and adding words straight from other apps with the Share button.</p>
+  </div>
+</section>
+
+<section class="band priv" id="privacy">
+  <div class="wrap">
+    <div>
+      <h2>Your words stay yours</h2>
+      <p>Letterwise has no accounts, no ads and no tracking. Your practice history is kept on your device. The developer never sees it.</p>
+      <p>Read the <a href="https://rickychangster.github.io/letterwise/privacy.html">privacy policy</a>.</p>
+    </div>
+    <div class="promise">
+      <div><b>No account</b><span>Open it and start. Nothing to sign up for.</span></div>
+      <div><b>No ads</b><span>Nothing competing for your attention.</span></div>
+      <div><b>No tracking</b><span>No analytics, and nothing sold or shared.</span></div>
+      <div><b>On your device</b><span>Your history lives on your phone or in your browser.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band get" id="get">
+  <div class="wrap">
+    <h2>Get Letterwise</h2>
+    <p>Free everywhere.</p>
+    <div class="cards">
+      <div class="card"><span class="tag">Coming soon</span><h3>iPhone</h3><p>The full app, with on-device voice look-up, Siri, reminders you can answer and a choice of voices. Coming soon to the App Store.</p></div>
+      <div class="card"><span class="tag on">Available now</span><h3>Web browser</h3><p>The same practice and look-up in your browser, and you can add it to your home screen. Voice look-up needs a browser with speech recognition, such as Chrome.</p><a class="go" href="https://rickychangster.github.io/letterwise/">Open Letterwise</a></div>
+      <div class="card"><span class="tag">In the works</span><h3>Android</h3><p>An Android version is being built for Google Play.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band faq" id="questions">
+  <div class="wrap">
+    <h2>Questions</h2>
+    <details><summary>Is it really free?</summary><p>Yes. Letterwise is free, with no ads, no subscription and nothing locked away.</p></details>
+    <details><summary>Do I need an account?</summary><p>No. There's nothing to sign up for. Your history is kept on your device.</p></details>
+    <details><summary>Which words does it practise?</summary><p>Rounds come from 500 commonly misspelled English words, plus any word you've looked up. Words you miss come back more often until they're solid.</p></details>
+    <details><summary>Does voice look-up send my voice anywhere?</summary><p>On iPhones that support it, recognition runs on the phone itself. Otherwise, and in the web version, your device's speech service is used (Apple's on iPhone, or your browser's). Letterwise doesn't record or keep your voice. The <a href="https://rickychangster.github.io/letterwise/privacy.html">privacy policy</a> has the details.</p></details>
+    <details><summary>How is the iPhone app different from the web version?</summary><p>The iPhone app adds on-device voice look-up, Siri and Home Screen shortcuts, a daily reminder you can answer from the notification, and your iPhone's best voices. The web version is great for trying it out or using it on a computer.</p></details>
+    <details><summary>Can I move my history to a new device?</summary><p>Yes. Back it up to a file in Settings and restore it on the new device. An optional iCloud copy is coming in the next iPhone update.</p></details>
+    <details><summary>Who makes Letterwise?</summary><p>Letterwise is made by Ricky Chang, an independent developer. Questions and ideas are welcome at <a href="mailto:letterwise@rickychang.com">letterwise@rickychang.com</a>.</p></details>
+  </div>
+</section>
+</main>
+
+<footer class="band">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="img/icon-192.png" alt="" width="34" height="34">Letterwise</a>
+    <a href="https://rickychangster.github.io/letterwise/support.html">Support</a>
+    <a href="https://rickychangster.github.io/letterwise/privacy.html">Privacy</a>
+    <a href="https://github.com/rickychangster/letterwise">Source on GitHub</a>
+    <a href="mailto:letterwise@rickychang.com">letterwise@rickychang.com</a>
+    <span>© 2026 Ricky Chang</span>
+  </div>
+</footer>
+</body>
+</html>
