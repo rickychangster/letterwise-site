@@ -5,8 +5,9 @@
 <title>Letterwise</title>
 <meta name="claude:search" content="The home page for Letterwise, a free spelling app: say a word to see how it's spelled, then practise it until it sticks. A navy hero with iPhone screenshots, feature sections, a privacy promise, where to get it, an invitation to join the Android beta, and common questions. A product landing page or app website.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Say a word to see how it's spelled, then practise it until it sticks. Free, no account, no ads. Coming soon to the App Store and Google Play; try it now in your browser.">
+<meta name="description" content="Say a word to see how it's spelled, then practise it until it sticks. Free, no account, no ads. On the App Store for iPhone, coming soon to Google Play, and in your browser.">
 <meta name="theme-color" content="#0F2C40">
+<meta name="apple-itunes-app" content="app-id=6851325331">
 <link rel="canonical" href="https://letterwise.rickychang.com/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://letterwise.rickychang.com/">
@@ -54,6 +55,8 @@ nav{display:flex;gap:22px;font-size:15px}nav a{color:var(--onDeepGrey);text-deco
 .btn.soon{border-color:#4E7593;color:var(--onDeep);cursor:default}
 .btn.soon small{display:block;font-weight:500;font-size:12px;color:var(--onDeepGrey);line-height:1.1}
 .btn.soon span{line-height:1.15}
+.btn.store span{line-height:1.15}.btn.store small{display:block;font-weight:500;font-size:12px;color:#4A3115;line-height:1.1}
+.btn.web{border-color:#4E7593;color:var(--onDeep)}.btn.web:hover{border-color:var(--onDeep)}
 .btn svg{flex:none}
 .sm{font-size:14px}
 
@@ -166,15 +169,12 @@ footer .brand{color:var(--onDeep);font-size:17px}
       <h1>Say the word. See how it's spelled.</h1>
       <p class="lede">Letterwise is a calm spelling companion for the everyday words that won't come, even when you know exactly what you mean. Say it out loud, see it spelled with the tricky letters marked, then practise it until it sticks.</p>
       <div class="btns">
-        <span class="btn soon" role="note" aria-label="Coming soon to the App Store for iPhone">
-          <svg width="22" height="26" viewBox="0 0 22 26" aria-hidden="true"><path fill="currentColor" d="M18.2 13.8c0-3.1 2.6-4.6 2.7-4.7-1.5-2.2-3.8-2.5-4.6-2.5-2-.2-3.8 1.2-4.8 1.2s-2.5-1.1-4.1-1.1C5.3 6.7 3.3 7.9 2.2 9.8c-2.2 3.8-.6 9.5 1.6 12.6 1 1.5 2.3 3.2 3.9 3.1 1.6-.1 2.2-1 4.1-1s2.4 1 4.1 1c1.7 0 2.8-1.5 3.8-3 1.2-1.7 1.7-3.4 1.7-3.5 0 0-3.2-1.2-3.2-5.2ZM15.1 4.6c.9-1 1.4-2.4 1.3-3.8-1.2.1-2.7.8-3.6 1.8-.8.9-1.5 2.3-1.3 3.7 1.4.1 2.7-.7 3.6-1.7Z"/></svg>
-          <span><small>Coming soon to the</small>App Store</span>
-        </span>
+        <a class="btn main store" href="https://apps.apple.com/app/letterwise-spelling-recall/id6851325331"><span><small>Free on the App Store</small>Download for iPhone</span></a>
         <span class="btn soon" role="note" aria-label="Coming soon to Google Play for Android">
           <svg width="22" height="24" viewBox="0 0 22 24" aria-hidden="true"><path fill="currentColor" d="M2.1.4C1.6.7 1.3 1.3 1.3 2v20c0 .7.3 1.3.8 1.6L13 12 2.1.4Zm12.3 13.1-2.4 2.5L4 23.7l11.6-6.6-1.2-3.6Zm0-3 1.2-3.6L4 .3l8 7.7 2.4 2.5Zm6 .1-3.4-1.9-2.7 2.8 2.7 2.8 3.4-1.9c1-.6 1-1.4 0-1.8Z"/></svg>
           <span><small>Coming soon to</small>Google Play</span>
         </span>
-        <a class="btn main" href="https://rickychangster.github.io/letterwise/">Try it free in your browser</a>
+        <a class="btn web" href="https://rickychangster.github.io/letterwise/">Try it in your browser</a>
       </div>
       <p class="note sm">Free. No account. No ads. For iPhone and Android. <a href="#android-test" class="onDeep">Join the Android beta</a>.</p>
     </div>
@@ -276,7 +276,7 @@ footer .brand{color:var(--onDeep);font-size:17px}
     <h2>Get Letterwise</h2>
     <p>Free everywhere.</p>
     <div class="cards">
-      <div class="card"><span class="tag">Coming soon</span><h3>iPhone</h3><p>The full app, with on-device voice look-up, Siri and Home Screen shortcuts, reminders you can answer and your iPhone's best voices. Coming soon to the App Store.</p></div>
+      <div class="card"><span class="tag on">Available now</span><h3>iPhone</h3><p>The full app, with on-device voice look-up, Siri and Home Screen shortcuts, reminders you can answer and your iPhone's best voices.</p><a class="go" href="https://apps.apple.com/app/letterwise-spelling-recall/id6851325331">Download on the App Store</a></div>
       <div class="card"><span class="tag on">Available now</span><h3>Web browser</h3><p>The same practice and look-up in your browser, and you can add it to your home screen. Voice look-up needs a browser with speech recognition, such as Chrome.</p><a class="go" href="https://rickychangster.github.io/letterwise/">Open Letterwise</a></div>
       <div class="card"><span class="tag on">Beta open</span><h3>Android</h3><p>The same app for Android, with voice look-up, Home Screen shortcuts, reminders you can answer and sharing words from other apps. The closed beta on Google Play is open now.</p><a class="go" href="#android-test">Join the beta</a></div>
     </div>

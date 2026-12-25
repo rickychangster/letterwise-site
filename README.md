@@ -8,9 +8,8 @@ Lexend Deca (SIL Open Font License, see `fonts/OFL-lexend-deca.txt`), self-hoste
 iPhone app's App Store set and the Android app's Play graphics (`play/graphics` on the private repo's
 `android` branch), all made from sample data, never real data.
 
-To change the App Store button once the app is live, replace the "Coming soon" `span.btn.soon` in the hero
-and the iPhone card with the App Store link, and add
-`<meta name="apple-itunes-app" content="app-id=6851325331">` to the head.
+Letterwise is on the App Store (https://apps.apple.com/app/letterwise-spelling-recall/id6851325331); the page links it
+from the hero and the iPhone card, and the head's `apple-itunes-app` meta shows Safari's Smart App Banner.
 
 © 2026 Ricky Chang. Page text and images: all rights reserved. Code: MIT.
 
