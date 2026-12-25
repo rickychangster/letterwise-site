@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <title>Letterwise</title>
-<meta name="claude:search" content="The home page for Letterwise, a free spelling app: say a word to see how it's spelled, then practise it until it sticks. A navy hero with iPhone screenshots, feature sections, a privacy promise, where to get it, and common questions. A product landing page or app website.">
+<meta name="claude:search" content="The home page for Letterwise, a free spelling app: say a word to see how it's spelled, then practise it until it sticks. A navy hero with iPhone screenshots, feature sections, a privacy promise, where to get it, an invitation to test the Android app, and common questions. A product landing page or app website.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Say a word to see how it's spelled, then practise it until it sticks. Free, no account, no ads. Coming soon to the App Store; try it now in your browser.">
+<meta name="description" content="Say a word to see how it's spelled, then practise it until it sticks. Free, no account, no ads. Coming soon to the App Store and Google Play; try it now in your browser.">
 <meta name="theme-color" content="#0F2C40">
 <link rel="canonical" href="https://letterwise.rickychang.com/">
 <meta property="og:type" content="website">
@@ -123,6 +123,16 @@ summary::after{content:'+';color:var(--amber);font-size:26px;line-height:1}
 details[open] summary::after{content:'–'}
 details p{color:var(--grey);margin-top:-6px}
 
+.invite{background:var(--soft)}
+.invite .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:8px clamp(24px,5vw,80px);align-items:start}
+.invite .btns,.invite .note{grid-column:2;margin-top:0}.invite .btns{margin:18px 0 6px}
+.invite .note{color:var(--grey)}
+.steps{list-style:none;counter-reset:s;margin:0;padding:0;display:grid;gap:14px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:44px minmax(0,1fr);column-gap:14px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.steps li::before{content:counter(s);grid-row:span 2;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--primary);color:light-dark(#fff,#0B141B);font-weight:800}
+.steps strong{font-size:18px}.steps span{color:var(--grey);font-size:16px}
+@media(max-width:820px){.invite .wrap{grid-template-columns:minmax(0,1fr)}.invite .btns,.invite .note{grid-column:1}}
+a.onDeep{color:#FFE2C7}
 footer{background:var(--deep);color:var(--onDeepGrey);font-size:15px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center}
 footer a{color:var(--onDeep)}
@@ -135,7 +145,7 @@ footer .brand{color:var(--onDeep);font-size:17px}
 <header>
   <div class="wrap">
     <a class="brand" href="#top"><img src="img/icon-192.png" alt="" width="34" height="34">Letterwise</a>
-    <nav aria-label="Sections"><a href="#features">Features</a><a href="#privacy">Privacy</a><a href="#get">Get it</a><a href="#questions">Questions</a></nav>
+    <nav aria-label="Sections"><a href="#features">Features</a><a href="#privacy">Privacy</a><a href="#get">Get it</a><a href="#android-test">Android test</a><a href="#questions">Questions</a></nav>
   </div>
 </header>
 
@@ -151,9 +161,13 @@ footer .brand{color:var(--onDeep);font-size:17px}
           <svg width="22" height="26" viewBox="0 0 22 26" aria-hidden="true"><path fill="currentColor" d="M18.2 13.8c0-3.1 2.6-4.6 2.7-4.7-1.5-2.2-3.8-2.5-4.6-2.5-2-.2-3.8 1.2-4.8 1.2s-2.5-1.1-4.1-1.1C5.3 6.7 3.3 7.9 2.2 9.8c-2.2 3.8-.6 9.5 1.6 12.6 1 1.5 2.3 3.2 3.9 3.1 1.6-.1 2.2-1 4.1-1s2.4 1 4.1 1c1.7 0 2.8-1.5 3.8-3 1.2-1.7 1.7-3.4 1.7-3.5 0 0-3.2-1.2-3.2-5.2ZM15.1 4.6c.9-1 1.4-2.4 1.3-3.8-1.2.1-2.7.8-3.6 1.8-.8.9-1.5 2.3-1.3 3.7 1.4.1 2.7-.7 3.6-1.7Z"/></svg>
           <span><small>Coming soon to the</small>App Store</span>
         </span>
+        <span class="btn soon" role="note" aria-label="Coming soon to Google Play for Android">
+          <svg width="22" height="24" viewBox="0 0 22 24" aria-hidden="true"><path fill="currentColor" d="M2.1.4C1.6.7 1.3 1.3 1.3 2v20c0 .7.3 1.3.8 1.6L13 12 2.1.4Zm12.3 13.1-2.4 2.5L4 23.7l11.6-6.6-1.2-3.6Zm0-3 1.2-3.6L4 .3l8 7.7 2.4 2.5Zm6 .1-3.4-1.9-2.7 2.8 2.7 2.8 3.4-1.9c1-.6 1-1.4 0-1.8Z"/></svg>
+          <span><small>Coming soon to</small>Google Play</span>
+        </span>
         <a class="btn main" href="https://rickychangster.github.io/letterwise/">Try it free in your browser</a>
       </div>
-      <p class="note sm">Free. No account. No ads. For iPhone, with an Android version in the works.</p>
+      <p class="note sm">Free. No account. No ads. For iPhone and Android. <a href="#android-test" class="onDeep">Help test it on Android</a>.</p>
     </div>
     <div class="phones">
       <div class="phone a"><img src="img/1-lookup-principle-440.webp" srcset="img/1-lookup-principle-440.webp 440w, img/1-lookup-principle-880.webp 880w" sizes="(max-width:820px) 46vw, 300px" width="440" height="956" alt="Letterwise on iPhone: looking up the word principle, split into parts, with the sound-alike principal explained."></div>
@@ -255,8 +269,24 @@ footer .brand{color:var(--onDeep);font-size:17px}
     <div class="cards">
       <div class="card"><span class="tag">Coming soon</span><h3>iPhone</h3><p>The full app, with on-device voice look-up, Siri, reminders you can answer and a choice of voices. Coming soon to the App Store.</p></div>
       <div class="card"><span class="tag on">Available now</span><h3>Web browser</h3><p>The same practice and look-up in your browser, and you can add it to your home screen. Voice look-up needs a browser with speech recognition, such as Chrome.</p><a class="go" href="https://rickychangster.github.io/letterwise/">Open Letterwise</a></div>
-      <div class="card"><span class="tag">In the works</span><h3>Android</h3><p>An Android version is being built for Google Play.</p></div>
+      <div class="card"><span class="tag">Testing now</span><h3>Android</h3><p>The Android version is in testing before it comes to Google Play. Testers can try it now.</p><a class="go" href="#android-test">Become a tester</a></div>
     </div>
+  </div>
+</section>
+
+<section class="band invite" id="android-test">
+  <div class="wrap">
+    <div>
+      <h2>Help test Letterwise on Android</h2>
+      <p>The Android app is in a small invite-only test before it comes to Google Play. Testers get it early, free, through the Play Store, and their feedback shapes the release.</p>
+    </div>
+    <ol class="steps">
+      <li><strong>Ask to join</strong><span>Email <a href="mailto:letterwise@rickychang.com?subject=Letterwise%20Android%20tester">letterwise@rickychang.com</a> with the Google account email you use on Google Play.</span></li>
+      <li><strong>Accept the invitation</strong><span>Once you've been added, open the test invitation on your Android phone, signed in with that account, and tap Accept.</span></li>
+      <li><strong>Install from Google Play</strong><span>Follow the link from the invitation to install Letterwise. Updates arrive through Play like any app.</span></li>
+    </ol>
+    <p class="btns"><a class="btn main" href="https://play.google.com/apps/internaltest/4701504957912491077">Open the tester invitation</a></p>
+    <p class="sm note">The invitation only works for accounts that have been added to the test. If Play says the app isn't available, you haven't been added yet.</p>
   </div>
 </section>
 
@@ -269,6 +299,7 @@ footer .brand{color:var(--onDeep);font-size:17px}
     <details><summary>Does voice look-up send my voice anywhere?</summary><p>On iPhones that support it, recognition runs on the phone itself. Otherwise, and in the web version, your device's speech service is used (Apple's on iPhone, or your browser's). Letterwise doesn't record or keep your voice. The <a href="https://rickychangster.github.io/letterwise/privacy.html">privacy policy</a> has the details.</p></details>
     <details><summary>How is the iPhone app different from the web version?</summary><p>The iPhone app adds on-device voice look-up, Siri and Home Screen shortcuts, a daily reminder you can answer from the notification, and your iPhone's best voices. The web version is great for trying it out or using it on a computer.</p></details>
     <details><summary>Can I move my history to a new device?</summary><p>Yes. Back it up to a file in Settings and restore it on the new device. An optional iCloud copy is coming in the next iPhone update.</p></details>
+    <details><summary>Is there an Android version?</summary><p>Yes, it's in testing now and coming to Google Play. <a href="#android-test">Here's how to become a tester</a>.</p></details>
     <details><summary>Who makes Letterwise?</summary><p>Letterwise is made by Ricky Chang, an independent developer. Questions and ideas are welcome at <a href="mailto:letterwise@rickychang.com">letterwise@rickychang.com</a>.</p></details>
   </div>
 </section>
