@@ -134,6 +134,14 @@ details p{color:var(--grey);margin-top:-6px}
 .step-link:not([href])::after{content:' (opening soon)';font-weight:500;margin-left:4px}
 @media(max-width:820px){.invite .wrap{grid-template-columns:minmax(0,1fr)}}
 a.onDeep{color:#FFE2C7}
+/* Android frame: squarer corners and a punch-hole camera */
+.phone.android{border-radius:clamp(20px,2.4vw,30px)}
+.phone.android img{border-radius:clamp(14px,1.8vw,22px)}
+.phone.android::before{content:'';position:absolute;top:clamp(12px,1.3vw,18px);left:50%;width:clamp(7px,.7vw,10px);aspect-ratio:1;margin-left:clamp(-5px,-.35vw,-3.5px);border-radius:50%;background:#05101A;box-shadow:0 0 0 2px rgba(255,255,255,.08);z-index:1}
+.droid-shots{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,230px));justify-content:center;gap:clamp(12px,3vw,40px);margin-top:clamp(28px,4vw,48px)}
+.droid-shots .phone{position:relative;width:auto;bottom:auto;left:auto;margin:0;box-shadow:0 18px 36px rgba(15,44,64,.22)}
+.droid-shots figcaption{position:absolute;left:0;right:0;bottom:-34px;text-align:center;font-size:15px;font-weight:700;color:var(--grey)}
+.droid-shots{padding-bottom:34px}
 footer{background:var(--deep);color:var(--onDeepGrey);font-size:15px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center}
 footer a{color:var(--onDeep)}
@@ -171,8 +179,8 @@ footer .brand{color:var(--onDeep);font-size:17px}
       <p class="note sm">Free. No account. No ads. For iPhone and Android. <a href="#android-test" class="onDeep">Join the Android beta</a>.</p>
     </div>
     <div class="phones">
-      <div class="phone a"><img src="img/1-lookup-principle-440.webp" srcset="img/1-lookup-principle-440.webp 440w, img/1-lookup-principle-880.webp 880w" sizes="(max-width:820px) 46vw, 300px" width="440" height="956" alt="Letterwise on iPhone: looking up the word principle, split into parts, with the sound-alike principal explained."></div>
-      <div class="phone b"><img src="img/2-practice-not-quite-440.webp" srcset="img/2-practice-not-quite-440.webp 440w, img/2-practice-not-quite-880.webp 880w" sizes="(max-width:820px) 46vw, 300px" width="440" height="956" alt="Practice after a miss on accommodate: letter tiles show the missing c and m, with a short explanation."></div>
+      <div class="phone a"><img src="img/1-lookup-principle-440.webp" srcset="img/1-lookup-principle-440.webp 440w, img/1-lookup-principle-880.webp 880w" sizes="(max-width:820px) 46vw, 300px" width="440" height="956" alt="Letterwise on iPhone, looking up the word principle, split into parts, with the sound-alike principal explained."></div>
+      <div class="phone b android"><img src="img/android-miss-360.webp" srcset="img/android-miss-360.webp 360w, img/android-miss-720.webp 720w" sizes="(max-width:820px) 46vw, 300px" width="360" height="640" alt="Letterwise on Android, practice after a miss on accommodate: letter tiles show the missing c and m, with a short explanation."></div>
     </div>
   </div>
 </section>
@@ -287,6 +295,11 @@ footer .brand{color:var(--onDeep);font-size:17px}
       <li><strong>Opt in to the beta</strong><span>Open the beta page on Google Play, signed in with the same account, and tap Become a tester.</span><a class="step-link" href="https://play.google.com/apps/testing/com.rickychang.letterwise">Opt in on Google Play</a></li>
       <li><strong>Install and try it</strong><span>Install Letterwise from Google Play using the link on the beta page. Updates arrive through Play like any app. Send feedback through Play or to <a href="mailto:letterwise@rickychang.com?subject=Letterwise%20Android%20feedback">letterwise@rickychang.com</a>.</span></li>
     </ol>
+    <div class="droid-shots" role="group" aria-label="Letterwise on Android">
+      <figure class="phone android"><img src="img/android-lookup-360.webp" srcset="img/android-lookup-360.webp 360w, img/android-lookup-720.webp 720w" sizes="(max-width:820px) 30vw, 230px" width="360" height="640" loading="lazy" alt="Letterwise on Android, looking up principle, with its parts and the sound-alike principal."><figcaption>Look up</figcaption></figure>
+      <figure class="phone android"><img src="img/android-progress-360.webp" srcset="img/android-progress-360.webp 360w, img/android-progress-720.webp 720w" sizes="(max-width:820px) 30vw, 230px" width="360" height="640" loading="lazy" alt="Letterwise on Android, the Progress screen with totals, the practice calendar and weekly accuracy."><figcaption>Progress</figcaption></figure>
+      <figure class="phone android"><img src="img/android-lookup-dark-360.webp" srcset="img/android-lookup-dark-360.webp 360w, img/android-lookup-dark-720.webp 720w" sizes="(max-width:820px) 30vw, 230px" width="360" height="640" loading="lazy" alt="Letterwise on Android in dark mode, looking up principle."><figcaption>Dark mode</figcaption></figure>
+    </div>
   </div>
 </section>
 
