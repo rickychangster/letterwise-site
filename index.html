@@ -125,7 +125,6 @@ details p{color:var(--grey);margin-top:-6px}
 
 .invite{background:var(--soft)}
 .invite .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:8px clamp(24px,5vw,80px);align-items:start}
-.soon-note{background:var(--surface);border-left:4px solid var(--amber);border-radius:10px;padding:12px 16px;font-size:16px}
 .steps{list-style:none;counter-reset:s;margin:0;padding:0;display:grid;gap:14px}
 .steps li{counter-increment:s;display:grid;grid-template-columns:44px minmax(0,1fr);column-gap:14px;row-gap:4px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
 .steps li::before{content:counter(s);grid-row:span 3;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--primary);color:light-dark(#fff,#0B141B);font-weight:800}
@@ -271,22 +270,21 @@ footer .brand{color:var(--onDeep);font-size:17px}
     <div class="cards">
       <div class="card"><span class="tag">Coming soon</span><h3>iPhone</h3><p>The full app, with on-device voice look-up, Siri, reminders you can answer and a choice of voices. Coming soon to the App Store.</p></div>
       <div class="card"><span class="tag on">Available now</span><h3>Web browser</h3><p>The same practice and look-up in your browser, and you can add it to your home screen. Voice look-up needs a browser with speech recognition, such as Chrome.</p><a class="go" href="https://rickychangster.github.io/letterwise/">Open Letterwise</a></div>
-      <div class="card"><span class="tag">Beta opening soon</span><h3>Android</h3><p>A closed beta on Google Play opens soon, before Letterwise for Android goes public.</p><a class="go" href="#android-test">Join the beta</a></div>
+      <div class="card"><span class="tag on">Beta open</span><h3>Android</h3><p>The closed beta on Google Play is open now, before Letterwise for Android goes public.</p><a class="go" href="#android-test">Join the beta</a></div>
     </div>
   </div>
 </section>
 
-<section class="band invite pending" id="android-test">
+<section class="band invite" id="android-test">
   <div class="wrap">
     <div>
       <h2>Join the Android beta</h2>
-      <p>Letterwise for Android starts with a closed beta on Google Play. Testers get it early and free through the Play Store, and their feedback shapes the release.</p>
+      <p>The closed beta of Letterwise for Android is open on Google Play. Testers get it early and free through the Play Store, and their feedback shapes the release.</p>
       <p>Google asks new apps to be tested by at least 12 people for 14 days before they can go public, so please keep it installed for two weeks and use it now and then.</p>
-      <p class="soon-note"><strong>Opening soon.</strong> The links below start working once Google approves the beta. Want a note when it opens? Email <a href="mailto:letterwise@rickychang.com?subject=Letterwise%20Android%20beta">letterwise@rickychang.com</a>.</p>
     </div>
     <ol class="steps">
-      <li><strong>Join the testers group</strong><span>Join the Letterwise testers Google Group with the Google account you use on Google Play.</span><!-- When the beta opens: add href="https://groups.google.com/g/letterwise-testers" --><a class="step-link">Join the group</a></li>
-      <li><strong>Opt in to the beta</strong><span>Open the beta page on Google Play, signed in with the same account, and tap Become a tester.</span><!-- When the beta opens: add href="https://play.google.com/apps/testing/com.rickychang.letterwise" --><a class="step-link">Opt in on Google Play</a></li>
+      <li><strong>Join the testers group</strong><span>Join the Letterwise testers Google Group with the Google account you use on Google Play.</span><a class="step-link" href="https://groups.google.com/g/letterwise-testers">Join the group</a></li>
+      <li><strong>Opt in to the beta</strong><span>Open the beta page on Google Play, signed in with the same account, and tap Become a tester.</span><a class="step-link" href="https://play.google.com/apps/testing/com.rickychang.letterwise">Opt in on Google Play</a></li>
       <li><strong>Install and try it</strong><span>Install Letterwise from Google Play using the link on the beta page. Updates arrive through Play like any app. Send feedback through Play or to <a href="mailto:letterwise@rickychang.com?subject=Letterwise%20Android%20feedback">letterwise@rickychang.com</a>.</span></li>
     </ol>
   </div>
@@ -301,7 +299,7 @@ footer .brand{color:var(--onDeep);font-size:17px}
     <details><summary>Does voice look-up send my voice anywhere?</summary><p>On iPhones that support it, recognition runs on the phone itself. Otherwise, and in the web version, your device's speech service is used (Apple's on iPhone, or your browser's). Letterwise doesn't record or keep your voice. The <a href="https://rickychangster.github.io/letterwise/privacy.html">privacy policy</a> has the details.</p></details>
     <details><summary>How is the iPhone app different from the web version?</summary><p>The iPhone app adds on-device voice look-up, Siri and Home Screen shortcuts, a daily reminder you can answer from the notification, and your iPhone's best voices. The web version is great for trying it out or using it on a computer.</p></details>
     <details><summary>Can I move my history to a new device?</summary><p>Yes. Back it up to a file in Settings and restore it on the new device. An optional iCloud copy is coming in the next iPhone update.</p></details>
-    <details><summary>Is there an Android version?</summary><p>Yes. A closed beta on Google Play opens soon, and then Letterwise comes to Google Play for everyone. <a href="#android-test">Here's how to join the beta</a>.</p></details>
+    <details><summary>Is there an Android version?</summary><p>Yes. The closed beta on Google Play is open now, and Letterwise comes to Google Play for everyone after it. <a href="#android-test">Here's how to join the beta</a>.</p></details>
     <details><summary>Who makes Letterwise?</summary><p>Letterwise is made by Ricky Chang, an independent developer. Questions and ideas are welcome at <a href="mailto:letterwise@rickychang.com">letterwise@rickychang.com</a>.</p></details>
   </div>
 </section>

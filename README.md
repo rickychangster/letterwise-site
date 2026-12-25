@@ -13,11 +13,9 @@ and the iPhone card with the App Store link, and add
 
 © 2026 Ricky Chang. Page text and images: all rights reserved. Code: MIT.
 
-## When the Android closed beta opens
+## Android closed beta
 
-Google Play only activates the join links after it approves the closed test. Then, in `index.html`:
-1. In the `#android-test` section, add `href="https://groups.google.com/g/letterwise-testers"` to the
-   "Join the group" link and `href="https://play.google.com/apps/testing/com.rickychang.letterwise"` to the
-   "Opt in on Google Play" link (both are marked with an HTML comment). Links without an href show as
-   "opening soon".
-2. Remove the `p.soon-note` paragraph, and change "Beta opening soon" on the Android card to "Beta open".
+Open since Dec 2026: testers join https://groups.google.com/g/letterwise-testers, then opt in at
+https://play.google.com/apps/testing/com.rickychang.letterwise. When Letterwise goes public on Google Play,
+replace the `#android-test` section with the Play Store link, and the hero's "Coming soon to Google Play" with it.
+(`.step-link` without an href still renders as "opening soon", for any future beta.)
