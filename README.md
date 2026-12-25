@@ -12,3 +12,12 @@ and the iPhone card with the App Store link, and add
 `<meta name="apple-itunes-app" content="app-id=6851325331">` to the head.
 
 © 2026 Ricky Chang. Page text and images: all rights reserved. Code: MIT.
+
+## When the Android closed beta opens
+
+Google Play only activates the join links after it approves the closed test. Then, in `index.html`:
+1. In the `#android-test` section, add `href="https://groups.google.com/g/letterwise-testers"` to the
+   "Join the group" link and `href="https://play.google.com/apps/testing/com.rickychang.letterwise"` to the
+   "Opt in on Google Play" link (both are marked with an HTML comment). Links without an href show as
+   "opening soon".
+2. Remove the `p.soon-note` paragraph, and change "Beta opening soon" on the Android card to "Beta open".
