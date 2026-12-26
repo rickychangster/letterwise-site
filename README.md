@@ -3,7 +3,9 @@
 The home page for [Letterwise](https://github.com/rickychangster/letterwise), served by GitHub Pages at
 **https://letterwise.rickychang.com/**.
 
-A single static page: `index.html` (no build step, no analytics, no third-party requests). Fonts are
+Static pages (no build step, no analytics, no third-party requests): `index.html`, plus `support.html` and
+`privacy.html`. Those two are made from the core repo's `src/pages/` text, the same text as the copies on
+rickychangster.github.io/letterwise/ that the apps open, so edit it there and run `python3 scripts/pages.py ../core`. Fonts are
 Lexend Deca (SIL Open Font License, see `fonts/OFL-lexend-deca.txt`), self-hosted. Screenshots come from the
 iPhone app's App Store set and the Android app's Play graphics (`play/graphics` on the private repo's
 `android` branch), all made from sample data, never real data.
