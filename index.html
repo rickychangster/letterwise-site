@@ -115,6 +115,11 @@ nav{display:flex;gap:22px;font-size:15px}nav a{color:var(--onDeepGrey);text-deco
 .card h3{margin:0}.card p{color:var(--grey);font-size:16px;margin:0 0 12px}
 .tag{align-self:flex-start;font-size:13px;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--soft);color:var(--primary)}
 .tag.on{background:var(--accent);color:light-dark(#fff,#0B141B)}
+.whatsnew ul{list-style:none;padding:0;margin:24px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.whatsnew li{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 18px;color:var(--grey);font-size:16px}
+.whatsnew li strong{display:block;color:var(--ink);margin-bottom:2px}
+.card .ver{font-size:15px;color:var(--grey);margin:0 0 10px}
+.card .go+.go{margin-top:6px}
 .card .go{margin-top:auto;font-weight:700}
 
 /* faq */
@@ -157,7 +162,7 @@ footer .brand{color:var(--onDeep);font-size:17px}
 <header>
   <div class="wrap">
     <a class="brand" href="#top"><img src="img/icon-192.png" alt="" width="34" height="34">Letterwise</a>
-    <nav aria-label="Sections"><a href="#features">Features</a><a href="#privacy">Privacy</a><a href="#get">Get it</a><a href="#android-test">Android beta</a><a href="#questions">Questions</a></nav>
+    <nav aria-label="Sections"><a href="#features">Features</a><a href="#new">New</a><a href="#privacy">Privacy</a><a href="#get">Get it</a><a href="#android-test">Android beta</a><a href="#questions">Questions</a></nav>
   </div>
 </header>
 
@@ -271,14 +276,32 @@ footer .brand{color:var(--onDeep);font-size:17px}
   </div>
 </section>
 
+<section class="band whatsnew" id="new">
+  <div class="wrap">
+    <h2>New in Letterwise 1.3</h2>
+    <p>On the web now, and in the Android beta. Coming to iPhone next.</p>
+    <ul>
+      <li><strong>Wordbook</strong>Every word you've practiced, by how well you know it, with the words to work on and the ones you've turned around.</li>
+      <li><strong>Rings and mastery</strong>Each right answer on a new day fills a ring. Three rings and a word is mastered.</li>
+      <li><strong>A streak that forgives</strong>Miss one day in a week and your streak keeps going.</li>
+      <li><strong>Daily five</strong>The same five words for everyone each day, ending with a Word of the day. From 1 January.</li>
+      <li><strong>Badges</strong>Small milestones, celebrated in the round that earns them.</li>
+      <li><strong>Letter tiles</strong>Right answers flip into place; misses show exactly which letters to fix.</li>
+      <li><strong>Kinder rounds</strong>Summaries lead with what went right, and a hard run gets a word you know.</li>
+      <li><strong>Family-friendly words</strong>Swear words and slurs stay hidden, on by default.</li>
+      <li><strong>A surprise</strong>Master 21 words to find it.</li>
+    </ul>
+  </div>
+</section>
+
 <section class="band get" id="get">
   <div class="wrap">
     <h2>Get Letterwise</h2>
     <p>Free everywhere.</p>
     <div class="cards">
-      <div class="card"><span class="tag on">Available now</span><h3>iPhone</h3><p>The full app, with on-device voice look-up, Siri and Home Screen shortcuts, reminders you can answer and your iPhone's best voices.</p><a class="go" href="https://apps.apple.com/app/letterwise-spelling-recall/id6851325331">Download on the App Store</a></div>
-      <div class="card"><span class="tag on">Available now</span><h3>Web browser</h3><p>The same practice and look-up in your browser, and you can add it to your home screen. Voice look-up needs a browser with speech recognition, such as Chrome.</p><a class="go" href="https://rickychangster.github.io/letterwise/">Open Letterwise</a></div>
-      <div class="card"><span class="tag on">Beta open</span><h3>Android</h3><p>The same app for Android, with voice look-up, Home Screen shortcuts, reminders you can answer and sharing words from other apps. The closed beta on Google Play is open now.</p><a class="go" href="#android-test">Join the beta</a></div>
+      <div class="card"><span class="tag on">Available now</span><h3>iPhone</h3><p class="ver">App Store: 1.0 · TestFlight beta: 1.2 · 1.3 coming next</p><p>The full app, with on-device voice look-up, Siri and Home Screen shortcuts, reminders you can answer and your iPhone's best voices. The 1.2 beta adds a copy of your history in your own iCloud Drive and sharing words from other apps.</p><a class="go" href="https://apps.apple.com/app/letterwise-spelling-recall/id6851325331">Download on the App Store</a><a class="go" href="https://testflight.apple.com/join/pKcXZpYD">Join the 1.2 beta on TestFlight</a></div>
+      <div class="card"><span class="tag on">Available now</span><h3>Web browser</h3><p class="ver">Version 1.3, with everything above</p><p>The same practice and look-up in your browser, and you can add it to your home screen. Voice look-up needs a browser with speech recognition, such as Chrome.</p><a class="go" href="https://rickychangster.github.io/letterwise/">Open Letterwise</a></div>
+      <div class="card"><span class="tag on">Beta open</span><h3>Android</h3><p class="ver">Closed beta on Google Play: 1.3</p><p>The same app for Android, with voice look-up, Home Screen shortcuts, reminders you can answer and sharing words from other apps. The closed beta on Google Play is open now.</p><a class="go" href="#android-test">Join the beta</a></div>
     </div>
   </div>
 </section>
